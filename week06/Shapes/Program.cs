@@ -11,8 +11,6 @@ class Program
         shapes.Add(new Rectangle("Blue", 4, 5));
         shapes.Add(new Circle("Green", 6));
 
-        // Polymorphism: the same GetArea() call runs a different
-        // version of the method depending on the actual shape.
         foreach (Shape shape in shapes)
         {
             string color = shape.GetColor();
